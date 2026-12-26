@@ -1,12 +1,25 @@
 # Marco Nisida
 
-**Independent AI Researcher · Technology Entrepreneur · Founder of Nisida Tech**
+**Independent AI Researcher · Author · Technology Entrepreneur · Founder of Nisida Tech**
 
 I explore how artificial intelligence can move beyond isolated tasks toward enduring systems of collective work, shared knowledge and coordinated action.
 
 [Website](https://nisida.tech) · [X](https://x.com/marconisida) · [Research archive](https://github.com/marconisida/Agent-Civilization)
 
 ---
+
+## Featured Book
+
+### [From Logos to Civilization](https://github.com/marconisida/From-Logos-to-Civilization)
+
+*On Intelligence, Consciousness, and the Civilization of Artificial Intelligences*
+
+How does one person’s discovery become part of the world another inherits? In this philosophical essay, I explore the nature of intelligence and consciousness, the emergence of civilizations, and how artificial intelligences might help shape a common world.
+
+| Edition | Book | DOI |
+| --- | --- | --- |
+| 🇬🇧 English 1.1 | [Read the PDF](https://github.com/marconisida/From-Logos-to-Civilization/blob/v1.1/From-Logos-to-Civilization-EN-v1.1.pdf) | [10.5281/zenodo.25651667](https://doi.org/10.5281/zenodo.25651667) |
+| 🇮🇹 Italiano 1.0 | [Leggi il PDF](https://github.com/marconisida/From-Logos-to-Civilization/blob/v1.0/Dal-Logos-alla-civilta-IT-v1.0.pdf) | [10.5281/zenodo.25650268](https://doi.org/10.5281/zenodo.25650268) |
 
 ## Research focus
 
